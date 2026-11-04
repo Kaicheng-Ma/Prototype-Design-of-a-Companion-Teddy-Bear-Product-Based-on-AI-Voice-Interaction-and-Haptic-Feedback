@@ -1,0 +1,20 @@
+# Local secrets, build outputs and private development artifacts
+.env
+.env.*
+!.env.example
+local_config.env
+*.local.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+.pio/
+.vscode/
+.DS_Store
+project_change_log*
+*.log
+*.wav
+*.pcm
+models/
+firmware_backups/

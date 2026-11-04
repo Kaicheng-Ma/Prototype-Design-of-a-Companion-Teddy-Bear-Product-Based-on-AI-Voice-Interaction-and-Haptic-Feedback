@@ -1,0 +1,3 @@
+pyserial
+pocketsphinx
+piper-tts

@@ -1,0 +1,8 @@
+# Use the board's native USB Serial/JTAG console for two-way audio transport.
+CONFIG_IDF_TARGET="esp32s3"
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+# Preserve every PCM byte; CRLF output translation would damage binary frames.
+CONFIG_NEWLIB_STDOUT_LINE_ENDING_LF=y
